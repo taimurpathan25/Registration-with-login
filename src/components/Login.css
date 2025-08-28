@@ -1,0 +1,213 @@
+body {
+  margin: 0;
+  font-family: "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #caf1e9;
+}
+code {
+  font-family:  "Courier New",
+    monospace;
+}
+.input-block{
+  margin-bottom: 1rem;
+  display: flex;
+  width: 60% !important;
+    margin: 0 auto;
+  justify-content: center;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+.login-form{
+display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding-bottom: 8rem;
+    background-color: #fff;
+  width: 45%;
+}
+.heading {
+    margin-bottom: 10px;
+    background: #1e8870;
+    padding: 20px 0;
+}
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #fff;
+  margin: 0;
+}
+
+.input-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #374151; /* Default gray */
+  transition: color 0.3s ease;
+}
+.input-field {
+  width: 100%;
+  padding-top: 12px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.input-field.focused {
+  border-bottom: 2px solid #1e8870; /* Blue underline */
+}
+
+.input-label.focused {
+  color: #1e8870; /* Blue label */
+}
+
+.input-field.error-input {
+  border-bottom: 2px solid #dc2626; /* Red underline */
+}
+
+.input-label.error-label {
+  color: #dc2626; /* Red label */
+}
+/* Error text */
+.error-name {
+  color: #dc2626;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+
+.button-login{
+    width: 20%;
+    margin: 1rem auto;
+    background-color: #1e8870;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.button-login:hover{
+    background-color: #0f493c;
+}
+p {
+  text-align: center;
+  color: #fff;
+}
+
+/* .error {
+  color: red;
+  font-size: 14px;
+} */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+/* .bg-gray-100 {
+  background-color: #f0f2f5;
+} */
+.text-center {
+  text-align: center;
+}
+.min-h-screen {
+  min-height: 100vh;
+}
+/* .rounded {
+  border-radius: 0.5rem;
+}
+.shadow-md {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+} */
+/* .text-2xl {
+  font-size: 1.5rem;
+}
+.font-bold {
+  font-weight: 700;
+} */
+/* .mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-3 {
+  margin-top: 0.75rem;
+} */
+/* .w-full {
+  width: 100%;
+} */
+.flex {
+  display: flex;
+}
+.justify-center {
+  justify-content: center;
+}
+.items-center {
+  align-items: center;
+}
+
+/* .password-toggle-icon{
+    position: absolute;
+    color: grey;
+    cursor: pointer;
+} */
+
+@media (max-width: 768px) {
+  form {
+    width: 100%;
+    padding: 0px;
+  }
+  .login-form{
+    width: 100%;
+  }
+  .form-signup{
+    width: 100% !important;
+  }
+  .form-grid {
+  display: grid;
+  grid-template-columns: 1fr !important;
+  gap: 20px;
+  }
+  .signup-page {
+    height: 100% !important;
+  }
+  
+}
+
+@media (min-width:601px) and (max-width:991px){
+    .form-signup{
+    width: 100% !important;
+  }
+}
+@media (max-width: 400px) {
+  h2 {
+    font-size: 1.25rem;
+  }
+  input,
+  button {
+    font-size: 14px;
+  }
+}
+/* Utility Classes */
+
+/* Responsive Design */
+/* Additional Styles */
+/* You can add more styles as needed */
+/* This file contains styles for the Login and Signup components */
+/* Ensure to import this CSS file in your components */
+/* Example: import './Login.css'; */
+/* End of Login.css */
+/* You can add more styles as needed */
+/* This file contains styles for the Login and Signup components */
+/* Ensure to import this CSS file in your components */
+/* Example: import './Login.css'; */
+/* End of Login.css */

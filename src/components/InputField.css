@@ -1,0 +1,58 @@
+.input-block{
+  margin-bottom: 1rem;
+  display: flex;
+  width: 60%;
+    margin: 0 auto;
+  justify-content: center;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+}
+
+.error-name{
+    color: red;
+    font-size: 11px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.password-toggle-icon{
+    position: absolute;
+    color: grey;
+    cursor: pointer;
+}
+
+.login-icon{
+    right: -4px;
+    top: 36px;
+}
+
+.signup-icon{
+    right: -4px;
+    top: 19px;
+}
+
+.signup-focused-input{
+background: rgb(217, 216, 216) !important;
+}
+
+/* .input-field {
+  width: 100%;
+    padding: 6px 5px;
+    border: none;
+    color: grey;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+  border-bottom: 2px solid #1e8870; 
+}
+
+.input-field::placeholder {
+  color: #999;
+  font-size: 14px;
+} */
